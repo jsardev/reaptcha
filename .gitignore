@@ -4,3 +4,4 @@ node_modules/
 coverage/
 *.log
 *.d.ts
+.kata.local.toml
